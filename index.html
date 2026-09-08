@@ -116,13 +116,13 @@ footer{padding:35px 0;color:#777;font-size:13px;display:flex;justify-content:spa
   h1{font-size:clamp(54px,16vw,86px)}
 }
 
-.work-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
-.work-gallery figure{margin:0;border:1px solid #e6e3de;background:#f8f6f2;overflow:hidden}
-.work-gallery img{display:block;width:100%;height:360px;object-fit:cover}
+.work-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.work-gallery figure{margin:0;border:1px solid #e6e3de;background:#f8f6f2;overflow:hidden;border-radius:16px}
+.work-gallery img{display:block;width:100%;height:auto;object-fit:contain;background:#f8f6f2}
 .work-gallery figcaption{padding:12px 14px;font-size:12px;line-height:1.5;color:#666}
 .case-highlight{margin-top:26px;padding:22px;border:1px solid #e6e3de;background:#faf9f6}
 .case-highlight strong{font-size:12px;text-transform:uppercase;letter-spacing:.12em}
-@media(max-width:900px){.work-gallery{grid-template-columns:1fr 1fr}.work-gallery img{height:300px}}
+@media(max-width:900px){.work-gallery{grid-template-columns:1fr}.work-gallery img{height:auto}}
 @media(max-width:600px){.work-gallery{grid-template-columns:1fr}.work-gallery img{height:auto;max-height:none}}
 </style>
 </head>
@@ -186,24 +186,18 @@ footer{padding:35px 0;color:#777;font-size:13px;display:flex;justify-content:spa
 
 <section id="work">
 <div class="container">
-  <div class="section-head"><div><div class="section-kicker">03 / Selected Work</div><h2>Three projects. Three different marketing problems.</h2></div><p class="section-note">Anonymized case studies based on hands-on work. No confidential metrics or client data are disclosed.</p></div>
+  <div class="section-head"><div><div class="section-kicker">03 / Selected Work</div><h2>Work across performance, social and content.</h2></div><p class="section-note">Anonymized, category-wise case studies based on hands-on work. No confidential metrics or client names are disclosed.</p></div>
+
+  <div class="section-kicker" style="margin-bottom:14px">Performance Marketing &amp; Meta Ads</div>
   <div class="work-grid">
-    <article class="work">
-      <div class="work-visual"><span class="work-number">01 / LAUNCH</span><div class="work-big">AWARE<br>TRAFFIC</div><span>Social + Meta Ads</span></div>
-      <div class="work-body"><h3>New Digital Platform</h3><p>Research-led launch work targeting youth through storytelling content and a Meta Ads campaign.</p><a href="#case1">View approach ↓</a></div>
-    </article>
-    <article class="work">
-      <div class="work-visual"><span class="work-number">02 / PAID</span><div class="work-big">ENGAGE<br>MORE</div><span>Meta Ads</span></div>
-      <div class="work-body"><h3>Product-Based Brand</h3><p>Buyer-persona-led engagement campaign using product-focused creatives and budget management.</p><a href="#case2">View approach ↓</a></div>
-    </article>
-    <article class="work">
-      <div class="work-visual"><span class="work-number">03 / SOCIAL</span><div class="work-big">STORY<br>FIRST</div><span>Instagram</span></div>
-      <div class="work-body"><h3>Food Industry Brand</h3><p>End-to-end Instagram management built around storytelling, reels, carousels and engagement.</p><a href="#case3">View approach ↓</a></div>
-    </article>
-    <article class="work">
-      <div class="work-visual"><span class="work-number">04 / CONTENT</span><div class="work-big">STORY<br>SELLS</div><span>Social Content</span></div>
-      <div class="work-body"><h3>Home Décor &amp; Furniture Brand</h3><p>Creative-led social content combining product storytelling, lifestyle narratives, carousels and animated posts.</p><a href="#case4">View work ↓</a></div>
-    </article>
+    <article class="work"><div class="work-visual"><div class="work-number">01</div><div class="work-big">LAUNCH</div><div>Research · Social · Meta Ads</div></div><div class="work-body"><h3>New Digital Platform</h3><p>Research-led launch work targeting youth through storytelling content and a Meta Ads campaign.</p><a href="#case1">View approach ↓</a></div></article>
+    <article class="work"><div class="work-visual"><div class="work-number">02</div><div class="work-big">ADS</div><div>Meta Ads · Engagement</div></div><div class="work-body"><h3>Product-Based Brand</h3><p>Buyer-persona-led engagement campaign using product-focused creatives and budget management.</p><a href="#case2">View approach ↓</a></div></article>
+  </div>
+
+  <div class="section-kicker" style="margin:45px 0 14px">Social Media &amp; Content</div>
+  <div class="work-grid">
+    <article class="work"><div class="work-visual"><div class="work-number">03</div><div class="work-big">SOCIAL</div><div>Instagram · Content · Engagement</div></div><div class="work-body"><h3>Food Industry Brand</h3><p>End-to-end Instagram management built around storytelling, reels, carousels and engagement.</p><a href="#case3">View approach ↓</a></div></article>
+    <article class="work"><div class="work-visual"><div class="work-number">04</div><div class="work-big">CONTENT</div><div>Creative Concepts · Storytelling</div></div><div class="work-body"><h3>Home Décor &amp; Furniture Brand</h3><p>Creative-led social content combining product storytelling, lifestyle narratives, carousels and selected animation.</p><a href="#case4">View visual work ↓</a></div></article>
   </div>
 </div>
 </section>
@@ -250,12 +244,10 @@ footer{padding:35px 0;color:#777;font-size:13px;display:flex;justify-content:spa
   </div>
   <div class="case-highlight"><strong>My contribution</strong><p>Creative concepts, content direction and selected post design/animation. The visuals below are selected examples of the work I contributed to.</p></div>
   <div class="work-gallery">
-    <figure><img src="./01-creative-carousel.jpg" alt="Creative storytelling carousel for a home décor and furniture brand"><figcaption>Creative storytelling carousel — concept and content direction.</figcaption></figure>
-    <figure><img src="./02-story-carousel.jpg" alt="Lifestyle storytelling carousel for a home décor and furniture brand"><figcaption>Lifestyle storytelling carousel — emotion-led product communication.</figcaption></figure>
-    <figure><img src="./03-product-carousel.jpg" alt="Product-focused carousel for a home décor and furniture brand"><figcaption>Product-focused carousel — visual storytelling around product benefits.</figcaption></figure>
-    <figure><img src="./04-lifestyle-carousel.jpg" alt="Lifestyle creative carousel for a home décor and furniture brand"><figcaption>Lifestyle creative — positioning the product inside everyday moments.</figcaption></figure>
-    <figure><img src="./05-category-carousel.jpg" alt="Product category carousel for a home décor and furniture brand"><figcaption>Category-led carousel — helping the audience explore product types.</figcaption></figure>
-    <figure><img src="./06-product-education.jpg" alt="Product education carousel for a home décor and furniture brand"><figcaption>Product education carousel — structure, material and craftsmanship storytelling.</figcaption></figure>
+    <figure><img src="01-creative-carousel.jpg" alt="Creative storytelling carousel for a home décor and furniture brand"><figcaption>Creative storytelling — concept and content direction.</figcaption></figure>
+    <figure><img src="02-story-carousel.jpg" alt="Lifestyle storytelling carousel for a home décor and furniture brand"><figcaption>Lifestyle storytelling — emotion-led product communication.</figcaption></figure>
+    <figure><img src="05-category-carousel.jpg" alt="Product category carousel for a home décor and furniture brand"><figcaption>Category-led content — helping the audience explore product types.</figcaption></figure>
+    <figure><img src="06-product-education.jpg" alt="Product education carousel for a home décor and furniture brand"><figcaption>Product education — material, structure and craftsmanship storytelling.</figcaption></figure>
   </div>
 </div>
 </section>
