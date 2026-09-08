@@ -8,12 +8,12 @@
 <style>
 :root{
   --bg:#f6f5f1;
-  --ink:#111111;
+  --ink:#101828;
   --muted:#676767;
   --line:#d9d7d0;
-  --card:#ffffff;
+  --card:#FFFFFFfff;
   --accent:#b7f36b;
-  --dark:#171717;
+  --dark:#101828;
   --max:1180px;
 }
 *{box-sizing:border-box}
@@ -99,7 +99,7 @@ h2{font-size:clamp(40px,5vw,72px);line-height:.95;letter-spacing:-.065em;margin:
 .contact h2{color:white}
 .contact p{color:#bbb;font-size:18px}
 .contact-links{display:flex;flex-direction:column;gap:12px;justify-content:center}
-.contact-link{padding:17px 20px;border:1px solid #444;border-radius:14px;transition:.2s}.contact-link:hover{background:#fff;color:#111;border-color:#fff;transform:translateX(4px)}
+.contact-link{padding:17px 20px;border:1px solid #444;border-radius:14px;transition:.2s}.contact-link:hover{background:#FFFFFF;color:#111;border-color:#FFFFFF;transform:translateX(4px)}
 footer{padding:35px 0;color:#777;font-size:13px;display:flex;justify-content:space-between}
 @media(max-width:850px){
   .navlinks{display:none}
@@ -125,13 +125,27 @@ footer{padding:35px 0;color:#777;font-size:13px;display:flex;justify-content:spa
 @media(max-width:900px){.work-gallery{grid-template-columns:1fr}.work-gallery img{height:auto}}
 @media(max-width:600px){.work-gallery{grid-template-columns:1fr}.work-gallery img{height:auto;max-height:none}}
 </style>
+
+<style id="portfolio-palette">
+:root{
+  --bg:#F6F7F9 !important;
+  --surface:#FFFFFF !important;
+  --ink:#101828 !important;
+  --muted:#667085 !important;
+  --line:#D9DEE8 !important;
+  --accent:#3157D5 !important;
+  --accent-soft:#E9EEFF !important;
+}
+body{background:var(--bg)!important;color:var(--ink)!important}
+a{color:inherit}
+</style>
 </head>
 <body>
 <nav>
   <div class="container nav-inner">
     <a class="logo" href="#top">SHIVANI.</a>
     <div class="navlinks">
-      <a href="#work">Work</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#brand">Personal Brand</a><a href="#contact">Contact</a>
+      <a href="#work">Work</a><a href="creative.html">Creative Work</a><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#brand">Personal Brand</a><a href="#contact">Contact</a>
     </div>
     <a class="cta" href="#contact">Let's Work</a>
   </div>
@@ -184,7 +198,11 @@ footer{padding:35px 0;color:#777;font-size:13px;display:flex;justify-content:spa
 </div>
 </section>
 
-<section id="work">
+<div class="creative-page-cta" style="margin:28px 0 10px;">
+<a href="creative.html" style="display:inline-block;padding:13px 20px;border:1px solid #101828;border-radius:999px;color:#101828;text-decoration:none;font-size:14px;">
+View Creative Content & Concepts →
+</a>
+</div><section id="work">
 <div class="container">
   <div class="section-head"><div><div class="section-kicker">03 / Selected Work</div><h2>Work across performance, social and content.</h2></div><p class="section-note">Anonymized, category-wise case studies based on hands-on work. No confidential metrics or client names are disclosed.</p></div>
 
